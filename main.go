@@ -57,6 +57,7 @@ var (
 
 // func to help w/ formating the countdown time
 func formatDuration(currentTime time.Duration) string {
+	// keep the formating in bounce
 	if currentTime < 0 {
 		currentTime = 0
 	}
